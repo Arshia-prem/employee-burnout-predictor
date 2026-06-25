@@ -1,3 +1,5 @@
+streamlit
+joblib
 pandas
 numpy
 matplotlib
@@ -5,5 +7,3 @@ seaborn
 scikit-learn==1.6.1
 xgboost
 imbalanced-learn
-joblib
-streamlit
